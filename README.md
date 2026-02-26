@@ -1,39 +1,17 @@
 Hi 👋 I'm Syed Ahsan
 
-🎓 BBIT Student at Virtual University of Pakistan  
-💻 Web Developer with 3+ Years of Experience  
-🚀 Passionate about building scalable web applications  
+BBIT Student | Web Developer (3+ Years Experience)
 
-👨‍💻 About Me
+I build dynamic web applications using PHP, MySQL & WordPress.  
+Interested in AI integration, automation, and scalable backend systems.
 
-- 🔭 Currently working as a Web Developer (Core PHP & WordPress)
-- 🧠 Strong grip on databases & backend logic
-- 🎨 Skilled in responsive UI design
-- ⚡ Interested in AI integration & automation
-- 📚 Continuously learning and improving
-
-🛠 Tech Stack
-
-Frontend:  
+Tech Stack
 HTML | CSS | Bootstrap | JavaScript  
-
-Backend:  
 Core PHP | MySQL  
+WordPress | Git | GitHub  
 
-CMS & Tools:  
-WordPress (Astra, Flatsome, Elementor)  
-Git & GitHub  
-XAMPP  
+Connect
+LinkedIn: https://www.linkedin.com/in/syed-ahsan-developer  
+Portfolio: https://portfolio-one-psi-1dhmqu6lu4.vercel.app/
 
-🌱 Currently Learning
-
-- Advanced Backend Architecture  
-- API Development  
-- AI & Automation Integration  
-
-📫 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/syed-ahsan-developer
-- 🌐 Portfolio: https://portfolio-one-psi-1dhmqu6lu4.vercel.app/
-
-⭐ Always open to collaboration and learning opportunities!
+Open to collaboration & growth opportunities.
