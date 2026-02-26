@@ -3,7 +3,7 @@ Hi 👋 I'm Syed Ahsan
 BBIT Student | Web Developer (3+ Years Experience)
 
 I build dynamic web applications using PHP, MySQL & WordPress.  
-Interested in AI integration, automation, and scalable backend systems.
+Focused on backend logic, database management, and responsive UI development.
 
 Tech Stack
 HTML | CSS | Bootstrap | JavaScript  
